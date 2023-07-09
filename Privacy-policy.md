@@ -1,0 +1,1 @@
+This app does not collect any informations, and it does not transmit any informations to other server you specified.
